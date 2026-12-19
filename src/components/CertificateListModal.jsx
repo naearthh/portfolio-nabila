@@ -51,7 +51,7 @@ export default function CertificateListModal({ certificate, onClose }) {
       ref={dialogRef}
       {...{ closedby: 'any' }}
       aria-labelledby={titleId}
-      className="m-auto max-h-[85dvh] w-[min(92vw,560px)] overflow-hidden rounded-2xl border border-line bg-card p-0 text-ink shadow-2xl"
+      className="m-auto max-h-[85dvh] w-[92vw] max-w-md overflow-hidden rounded-2xl border border-line bg-card p-0 text-ink shadow-2xl sm:max-w-[560px]"
     >
       {certificate && (
         <div className="flex max-h-[85dvh] flex-col">

@@ -52,7 +52,7 @@ export default function ProjectModal({ project, onClose }) {
       ref={dialogRef}
       {...{ closedby: 'any' }}
       aria-labelledby={titleId}
-      className="m-auto max-h-[90dvh] w-[min(92vw,780px)] overflow-y-auto rounded-2xl border border-line bg-card p-0 text-ink shadow-2xl"
+      className="m-auto max-h-[90dvh] w-[92vw] max-w-md overflow-y-auto rounded-2xl border border-line bg-card p-0 text-ink shadow-2xl sm:max-w-[780px]"
     >
       {project && (
         <div>

@@ -9,12 +9,12 @@ export default function BentoFooter({
   const isId = lang === 'id';
 
   return (
-    <footer id="contact-footer" className="mt-24 scroll-mt-24">
-      <div className="grid items-stretch gap-5 lg:grid-cols-12">
+    <footer id="contact-footer" className="mt-20 scroll-mt-24 sm:mt-24">
+      <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12 lg:gap-5">
         {/* Left: Warm Mustard Yellow — LET'S WORK TOGETHER! + Pop-out Cutout Portrait */}
-        <div className="relative flex min-h-[210px] items-center rounded-3xl bg-mustard px-7 py-7 text-[#332018] sm:min-h-[220px] sm:px-8 lg:col-span-5">
-          <div className="relative z-10 max-w-[58%]">
-            <h2 className="editorial-display text-4xl leading-[0.94] text-[#332018] sm:text-5xl">
+        <div className="relative flex min-h-[180px] items-center rounded-3xl bg-mustard px-5 py-6 text-[#332018] sm:min-h-[220px] sm:px-8 sm:py-7 lg:col-span-5">
+          <div className="relative z-10 max-w-[56%]">
+            <h2 className="editorial-display text-3xl leading-[0.94] text-[#332018] sm:text-5xl">
               LET&apos;S
               <br />
               WORK
@@ -26,12 +26,12 @@ export default function BentoFooter({
           <img
             src={cutoutSrc}
             alt="Nur Nabila"
-            className="pointer-events-none absolute bottom-0 right-2 h-[250px] w-auto select-none object-contain object-bottom drop-shadow-[0_10px_18px_rgba(51,32,24,0.2)] sm:right-4 sm:h-[275px]"
+            className="pointer-events-none absolute bottom-0 right-2 h-[205px] w-auto select-none object-contain object-bottom drop-shadow-[0_10px_18px_rgba(51,32,24,0.2)] sm:right-4 sm:h-[275px]"
           />
         </div>
 
         {/* Right: Dusty Slate Blue — Compact 2-Row Horizontal Contact Grid */}
-        <div className="flex flex-col justify-between rounded-3xl bg-slate px-7 py-6 text-cream sm:px-8 sm:py-7 lg:col-span-7">
+        <div className="flex flex-col justify-between rounded-3xl bg-slate px-5 py-6 text-cream sm:px-8 sm:py-7 lg:col-span-7">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-cream/80">
               {isId ? 'HUBUNGI SAYA' : 'GET IN TOUCH'}

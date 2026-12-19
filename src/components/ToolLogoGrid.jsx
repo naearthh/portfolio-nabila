@@ -183,7 +183,7 @@ export default function ToolLogoGrid({
   const { lang } = useLanguage();
 
   return (
-    <div className="mt-4 grid w-fit grid-cols-4 gap-3 sm:gap-3.5">
+    <div className="mt-4 grid w-fit max-w-full grid-cols-4 gap-3 sm:gap-3.5">
       {tools.map((key) => {
         const tool = TOOL_CATALOG[key];
         if (!tool) return null;
@@ -209,7 +209,7 @@ export default function ToolLogoGrid({
 
             <span
               role="tooltip"
-              className="pointer-events-none absolute -top-11 left-1/2 z-30 -translate-x-1/2 whitespace-nowrap rounded-lg bg-[#332018] px-2.5 py-1.5 text-[11px] font-medium text-[#F8F5EE] opacity-0 shadow-lg transition-all duration-150 group-hover:-top-12 group-hover:opacity-100 group-focus-visible:-top-12 group-focus-visible:opacity-100"
+              className="pointer-events-none absolute -top-11 left-1/2 z-30 max-w-[200px] -translate-x-1/2 whitespace-normal rounded-lg bg-[#332018] px-2.5 py-1.5 text-center text-[11px] font-medium text-[#F8F5EE] opacity-0 shadow-lg transition-all duration-150 group-hover:-top-12 group-hover:opacity-100 group-focus-visible:-top-12 group-focus-visible:opacity-100 sm:max-w-none sm:whitespace-nowrap"
             >
               {lang === 'en' && key === 'word'
                 ? 'Microsoft Word — Official Docs, Minutes & SOPs'

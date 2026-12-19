@@ -10,7 +10,7 @@ export default function App() {
     <ThemeProvider>
       <LanguageProvider>
         <BrowserRouter>
-          <div className="min-h-dvh bg-bg text-ink">
+          <div className="min-h-dvh overflow-x-clip bg-bg text-ink">
             <Topbar />
             <Routes>
               <Route path="/" element={<AnalyticsPage />} />

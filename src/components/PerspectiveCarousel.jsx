@@ -54,12 +54,12 @@ export default function PerspectiveCarousel({
   }
 
   const stageHeight = compact
-    ? 'h-[280px] sm:h-[300px]'
-    : 'h-[430px] sm:h-[460px]';
+    ? 'h-[260px] sm:h-[300px]'
+    : 'h-[410px] sm:h-[460px]';
   const cardWidth = compact
-    ? 'w-[260px] sm:w-[300px]'
-    : 'w-[300px] sm:w-[360px]';
-  const stepX = compact ? 235 : 285;
+    ? 'w-[min(76vw,250px)] sm:w-[300px]'
+    : 'w-[min(84vw,300px)] sm:w-[360px]';
+  const stepX = compact ? 215 : 275;
   const stepZ = compact ? 110 : 130;
 
   return (

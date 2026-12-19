@@ -21,7 +21,7 @@ export const translations = {
         heroSubheadline:
           'Lulusan S1 Matematika IPB University & pemegang sertifikasi BNSP Associate Data Scientist (2026). Berfokus pada Pembersihan Data, Kontrol Kualitas, Analisis SQL, dan Pengembangan Dashboard.',
         ctaConnect: 'Mari Terhubung',
-        ctaCv: 'Unduh CV',
+        ctaCv: 'Lihat CV',
         portraitLabel: 'nabila_formal.jpeg',
         portraitAlt: 'Potret formal Nur Nabila',
         metrics: [
@@ -157,7 +157,7 @@ export const translations = {
         heroSubheadline:
           'Lulusan S1 Matematika IPB University dengan pengalaman memimpin Departemen HRD, mengoordinasikan 65+ panitia, mengelola 100+ dokumen operasional, serta validasi data & People Analytics.',
         ctaConnect: 'Mari Terhubung',
-        ctaCv: 'Unduh CV',
+        ctaCv: 'Lihat CV',
         portraitAlt: 'Potret semi-formal Nur Nabila',
         metrics: [
           { value: '100+', label: 'Dokumen Dikelola' },
@@ -337,7 +337,7 @@ export const translations = {
         heroSubheadline:
           'Bachelor of Mathematics graduate from IPB University & BNSP-certified Associate Data Scientist (2026), focused on Data Cleaning, Quality Control, SQL Analysis, and Dashboard Development.',
         ctaConnect: "Let's Connect",
-        ctaCv: 'Download CV',
+        ctaCv: 'View CV',
         portraitLabel: 'nabila_formal.jpeg',
         portraitAlt: 'Formal portrait of Nur Nabila',
         metrics: [
@@ -473,7 +473,7 @@ export const translations = {
         heroSubheadline:
           'Bachelor of Mathematics graduate from IPB University with experience leading an HRD Department, coordinating 65+ committee members, managing 100+ operational documents, and applying data validation & People Analytics.',
         ctaConnect: "Let's Connect",
-        ctaCv: 'Download CV',
+        ctaCv: 'View CV',
         portraitAlt: 'Semi-formal portrait of Nur Nabila',
         metrics: [
           { value: '100+', label: 'Documents Managed' },

@@ -5,7 +5,7 @@ import {
   BookOpen,
   Briefcase,
   ChevronDown,
-  Download,
+  FileText,
   Github,
   ZoomIn,
 } from 'lucide-react';
@@ -46,15 +46,15 @@ export default function AnalyticsPage() {
   }, [activeFilter]);
 
   return (
-    <main className="mx-auto max-w-6xl px-5 pb-16 pt-8 sm:px-8 sm:pt-12">
+    <main className="mx-auto max-w-6xl overflow-x-hidden px-4 pb-16 pt-6 sm:px-6 sm:pt-12 lg:px-8">
       {/* 1. EDITORIAL HERO — BALANCED 2-COLUMN */}
-      <section className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+      <section className="grid grid-cols-1 items-center gap-6 md:gap-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">
-          <span className="inline-flex items-center rounded-full bg-slate px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-cream">
+          <span className="inline-flex max-w-full flex-wrap items-center rounded-full bg-slate px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-cream sm:px-4 sm:text-[11px] sm:tracking-[0.2em]">
             DATA CLEANING · SQL · POWER BI · PYTHON
           </span>
 
-          <h1 className="editorial-display mt-4 text-6xl leading-[0.9] tracking-tight text-ink sm:text-7xl lg:text-[5.25rem]">
+          <h1 className="editorial-display mt-4 break-words text-4xl leading-tight tracking-tight text-ink sm:text-6xl sm:leading-[0.9] lg:text-[5.25rem]">
             DATA ANALYTICS
           </h1>
 
@@ -75,10 +75,9 @@ export default function AnalyticsPage() {
               href="/docs/CV_NurNabila_DataAnalyst_DenganFoto.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              download
               className="inline-flex items-center gap-2 rounded-full bg-espresso px-6 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-opacity hover:opacity-90"
             >
-              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <FileText className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{page.ctaCv}</span>
             </a>
           </div>
@@ -88,7 +87,7 @@ export default function AnalyticsPage() {
         <div className="lg:col-span-5">
           <EditorialFrame
             aspectClass="aspect-[4/5]"
-            className="mx-auto w-full max-w-[340px]"
+            className="mx-auto w-full max-w-[300px] sm:max-w-[340px]"
           >
             {!portraitError ? (
               <img
@@ -129,7 +128,7 @@ export default function AnalyticsPage() {
       {/* 3. SELECTED WORKS — WARM MUSTARD YELLOW BENTO BLOCK */}
       <section
         id="featured-projects"
-        className="mt-8 scroll-mt-24 rounded-3xl bg-mustard p-6 text-[#332018] sm:p-8"
+        className="mt-8 scroll-mt-24 overflow-hidden rounded-3xl bg-mustard p-5 text-[#332018] sm:p-8"
       >
         <div className="flex flex-col justify-between gap-4 border-b border-[#332018]/15 pb-5 md:flex-row md:items-end">
           <div>
@@ -264,9 +263,9 @@ export default function AnalyticsPage() {
       </section>
 
       {/* 4. SPLIT BENTO: TOOLS (SLATE BLUE) + HOW I WORK (DEEP ESPRESSO) */}
-      <section className="mt-8 grid gap-5 lg:grid-cols-12">
+      <section className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-5">
         {/* Left: Dusty Slate Blue Tools & Capabilities */}
-        <div className="flex flex-col justify-between rounded-3xl bg-slate p-6 text-cream sm:p-8 lg:col-span-5">
+        <div className="flex flex-col justify-between overflow-hidden rounded-3xl bg-slate p-5 text-cream sm:p-8 lg:col-span-5">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-cream/80">
               {page.skillsSection.eyebrow}
@@ -296,7 +295,7 @@ export default function AnalyticsPage() {
         </div>
 
         {/* Right: Deep Espresso 4-Step Process */}
-        <div className="flex flex-col justify-between rounded-3xl bg-espresso p-6 text-cream sm:p-8 lg:col-span-7">
+        <div className="flex flex-col justify-between overflow-hidden rounded-3xl bg-espresso p-5 text-cream sm:p-8 lg:col-span-7">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-mustard">
               {page.workflowSection.eyebrow}

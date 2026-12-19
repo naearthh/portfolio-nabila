@@ -7,7 +7,7 @@ export default function EditorialFrame({
   children,
 }) {
   return (
-    <div className={`group relative ${className}`}>
+    <div className={`group relative mr-2 ${className}`}>
       {/* Subtle editorial offset backdrop */}
       <div
         aria-hidden="true"
